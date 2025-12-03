@@ -16,7 +16,7 @@ CLASS_MAP = {
     "yellow cone": 4
 }
 
-EPOCHS = 50
+EPOCHS = 300
 
 class ConeDataset(Dataset):
     def __init__(self, root_dir, transform=None):
@@ -54,6 +54,7 @@ class ConeDataset(Dataset):
 # DEVICE
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
 
 # DATASET
 train_transform = transforms.Compose([
