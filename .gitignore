@@ -1,4 +1,7 @@
-/crops
-.venv
+/crops/
+.venv/
+venv/
 .env
-.zip
+*.zip
+run*/
+*.txt
